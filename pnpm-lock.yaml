@@ -172,6 +172,9 @@ importers:
       '@actual-app/api':
         specifier: ^26.9.0
         version: 26.9.0
+      '@ericjunior1/statement-importer':
+        specifier: 0.2.0
+        version: 0.2.0(@napi-rs/canvas@0.1.100)
       better-sqlite3:
         specifier: ^13.0.3
         version: 13.0.3
@@ -233,6 +236,11 @@ packages:
 
   '@bufbuild/protobuf@2.14.1':
     resolution: {integrity: sha512-agRJn3+EJDUe8AvxTx/LnHA/GErvLE62pSaSk7+MwFOtOv8eWBu/qCq2qoZjBjVZ3C2aiFJCveuSs17KMkYGOw==}
+
+  '@ericjunior1/statement-importer@0.2.0':
+    resolution: {integrity: sha512-KpUi+f1iaL81IKdScg5mW+OwhmnUhBT7vl1MtIU6ql69mN/pax9Lc2JgGPNMdNHhzTnYMxFx9rXNWhjNVc0jiw==}
+    engines: {node: '>=22'}
+    hasBin: true
 
   '@esbuild/aix-ppc64@0.28.2':
     resolution: {integrity: sha512-XExcO+dvLKvVtNTibSTBej1NCAbaGhWn9Ww1ZPx80qsahhPFe/8jgWP0IchNe0F3HwkU7n8ejhH8bjonqht8mQ==}
@@ -1268,6 +1276,15 @@ packages:
     resolution: {integrity: sha512-/y4/bH9YNU5hi9NIrpOuvGXFcxrj3CMrV+/AYpowAYTpHn8gX/XPFjNy766FPoYY0miQhdW977JFWKGNhBdwyQ==}
     engines: {node: '>=22.19.0'}
 
+  unpdf@1.8.1:
+    resolution: {integrity: sha512-xkURhy2SoGpOIH0a1gLHNkASPIQYonadDJs2AQwPEfUakafeD9EA1WTWWsaR++gfTCXJpV27W7tU1nXuk82UKQ==}
+    engines: {node: '>=22'}
+    peerDependencies:
+      '@napi-rs/canvas': ^0.1.69 || ^1.0.0
+    peerDependenciesMeta:
+      '@napi-rs/canvas':
+        optional: true
+
   util-deprecate@1.0.2:
     resolution: {integrity: sha512-EPD5q1uXyFxJpCrLnCc1nHnq3gOa6DZBocAIiI2TaSCA7VCJ1UJDMagCzIkXNsUYfD1daK//LTEQ8xiIbrHtcw==}
 
@@ -1412,6 +1429,12 @@ snapshots:
       uuid: 14.0.2
 
   '@bufbuild/protobuf@2.14.1': {}
+
+  '@ericjunior1/statement-importer@0.2.0(@napi-rs/canvas@0.1.100)':
+    dependencies:
+      unpdf: 1.8.1(@napi-rs/canvas@0.1.100)
+    transitivePeerDependencies:
+      - '@napi-rs/canvas'
 
   '@esbuild/aix-ppc64@0.28.2':
     optional: true
@@ -2291,6 +2314,10 @@ snapshots:
   undici-types@7.18.2: {}
 
   undici@8.10.2: {}
+
+  unpdf@1.8.1(@napi-rs/canvas@0.1.100):
+    optionalDependencies:
+      '@napi-rs/canvas': 0.1.100
 
   util-deprecate@1.0.2: {}
 

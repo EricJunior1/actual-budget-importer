@@ -1,0 +1,1 @@
+The three synthetic PDF fixtures come from [SaveWise Statement Importer](https://github.com/EricJunior1/savewise-statement-importer/tree/cdd55cf/test/fixtures) under the included MIT license. The wallet sample covers a continuous sequence including fees. The MoMo sample has unverified balance gaps. The bank sample lacks the required wallet layout.

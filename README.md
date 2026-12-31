@@ -10,6 +10,14 @@ can be uploaded directly or received from Paperless-ngx. Categories are loaded
 from Actual Budget, and new category groups and categories can be created from
 the importer.
 
+For a Ghana wallet text PDF with a balance before and after each transaction,
+enable **Mobile money (before and after balances)** under Ghana in parser settings.
+The parser uses the change in balance, including fees, and preserves statement
+order. A missing movement, rejected row or unverifiable sequence stops import.
+Only synthetic layouts have been tested. Review the direction and amount of
+each payment against your original file. Scans and locked statements are
+unsupported. This parser accepts up to 60 pages and 20 MiB.
+
 For older WiZink statements with separate operation and posting date columns,
 enable **WiZink (older format)** in parser settings before selecting it for an
 upload or Paperless-ngx correspondent.
